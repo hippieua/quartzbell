@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "fw_version": "1.1.0",
-  "url": "https://github.com/hippieua/quartzbell/releases/download/v1.1.0/fw-1.1.0.bin",
-  "sha256": "22cfc3d0da59ef85e334517a6ccce621d55df7e9f4a50a9fed3fd9af8dcd859e",
-  "signature": "MEYCIQDTMwU/+yA/HxhlvFH3SHZQrlh9GgrOqKo0YoUbKW0NSAIhAOHdNyHM50yNJbC4U98RPvT5AtjJvGajax1S/G5XNxZI"
+  "fw_version": "1.1.3",
+  "url": "https://github.com/hippieua/quartzbell/releases/download/v1.1.3/fw-1.1.3.bin",
+  "sha256": "8b299706a0522cf8187e1256a600e69686d4e4d8b685bb99aeb03bfc27a217a5",
+  "signature": "MEUCIQD8L3Ruf+/H73YSc0G/gMD/939w9PDaLGnoADU9eQm3jgIgdj75iggH0epxAOLddWlJWEAJzwwxm/hPCVfJv0ooh4c="
 }
